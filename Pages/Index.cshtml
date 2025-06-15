@@ -1,0 +1,21 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+    Random random = new Random();
+}
+
+<div class="text-center">
+    <h1 class="display-4">Добро пожаловать!</h1>
+
+    <p>Текущее время: @DateTime.Now.ToLongTimeString()</p>
+    <p>Текущее дата: @DateTime.Now.ToLongDateString()</p>
+    <p>Номер текущего дня в году: @DateTime.Now.DayOfYear</p>
+    <p>Текущий день недели: @DateTime.Now.DayOfWeek</p>
+    <br />
+    <p>Случайное число: @random.Next()</p>
+</div>
+
+
+
+
